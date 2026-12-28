@@ -1,0 +1,13 @@
+﻿criterio,descripcion,ha,pct_zona,pct_acumulado
+zepa,"Red Natura 2000: ZEPA",28824,22.5,22.5
+zec,"Red Natura 2000: ZEC",31974,24.9,24.9
+enp,"Espacios naturales protegidos",14809,11.6,25.0
+humedales,"Humedales catalogados + 100 m",626,0.5,25.0
+montes,"Montes de utilidad pública y preservados",6910,5.4,29.5
+vias_pec,"Vías pecuarias",2378,1.9,30.7
+hab_prior,"Hábitats de interés comunitario prioritarios",16523,12.9,39.9
+agua,"Cauces (25 m) y láminas de agua",2380,1.9,40.4
+urbano,"Suelo urbano y urbanizable; núcleos + 500 m",21456,16.7,52.1
+carreteras,"Carreteras + 50 m",6157,4.8,54.5
+pendiente,"Pendiente > 10 %",44743,34.9,68.6
+libre,"Suelo sin exclusiones",40206,31.4,

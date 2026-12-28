@@ -1,0 +1,23 @@
+﻿nombre,tension,operador,x,y
+"Subestación de Morata","400000;220000","Red Eléctrica de España",462273,4456359
+"Subestación de Moraleja","400000;220000","Red Eléctrica de España",425554,4456951
+"Subestación Leganés","220000","Red Eléctrica de España",433961,4462859
+"Subestación de Valdemoro","220000","Red Eléctrica de España",445107,4446089
+"Subestación de La Fortuna","220000;45000","Red Eléctrica de España",433479,4466544
+"SET Retamar","220000;45000","Red Eléctrica de España",438558,4465224
+"Subestación Eléctrica de Pinto","220000;45000","",437059,4456149
+"Subestación de Huelves","220000;66000","Iberdrola",505182,4434315
+"Subestación Torrecilla","220000","Red Eléctrica de España",447888,4463331
+"Los Pradillos","220000","",430120,4442747
+"(sin nombre)","220000","",428452,4425955
+"Subestación Aceca","220000;132000;45000","Red Eléctrica de España",426657,4421651
+"Belinchon","400000","Red Eléctrica de España",493206,4431525
+"Subestación Eléctrica de Fuenlabrada","220000","Iberdrola;REE",433543,4458749
+"Estación transformadora ST Parla","220000","Iberdrola distribución",434892,4452731
+"Subestación de Pinto","220000","",438532,4457256
+"Subestación Aguacate","220000","Red Eléctrica de España",436463,4468530
+"Subestación Getafe","220000","",441277,4463307
+"SET Lucero","220000","",424947,4465976
+"Subestación Arganda","220000;45000;15000","",460987,4461383
+"Subestación de Villaverde","220000;132000;45000","",443347,4465841
+"Subestación Colectora Belinchón","400000;132000;30000","",493552,4431571
